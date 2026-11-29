@@ -3,7 +3,7 @@
 </h1>
 
 <div align="center">
-  <img src="banner.png" width="100%" alt="Pratik's banner">
+  <img src="bannerz.png" width="100%" alt="Pratik's banner">
 </div>
 
 ## 👨‍💻 About Me
