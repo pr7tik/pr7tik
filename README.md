@@ -6,30 +6,30 @@
   <img src="bannerz.png" width="100%" alt="Pratik's banner">
 </div>
 
-## 👨‍💻 About Me
+## ABOUT ME
 
 I'm **Pratik Rao**, a B.Tech CSE student.
-Breaking Things & Building Better Ones. ⚡
+Breaking Things & Building Better Ones. 
 
-### 🌱 Currently Learning
+### // Currently Learning
 - C++
 - Python
 - Git & Linux
 - Web Development
 
-### 💡 Interests
+### // Interests
 - Software Engineering
 - Full Stack Development
 - Data Structures & Algorithms
 - Open Source
 
-### 🎯 Goals
+### // Goals
 - Build real-world software projects
 - Improve problem-solving and DSA
 - Learn software engineering fundamentals
 - Explore backend and systems engineering
 
-### 🛠️ Technologies & Tools
+### // Technologies & Tools
 
 <div align="center">
   <img src="https://skillicons.dev/icons?i=cpp,python,js,html,css,git,github,linux,vscode" />
